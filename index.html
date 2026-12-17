@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08090b" />
+    <meta name="description" content="Rethesh Narayanagiri — software, AI and security projects built with curiosity." />
+    <title>Rethesh Narayanagiri — Digital portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <canvas id="world" aria-hidden="true"></canvas>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="Rethesh Narayanagiri, home"><span class="mark">R<span>.</span></span><span class="wordmark-name">RETHESH<br />NARAYANAGIRI</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#work">Selected work</a><a href="#about">About</a><a href="#recognition">Recognition</a>
+      </nav>
+      <a class="nav-contact" href="https://www.linkedin.com/in/rethesh-narayanagiri/" target="_blank" rel="noreferrer">Let’s connect <span>↗</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow reveal"><span class="status-dot"></span> SOFTWARE · AI · SECURITY <span class="eyebrow-line"></span> HYDERABAD, IN</div>
+          <h1 class="hero-title reveal"><span>I build</span><span class="title-second">intelligent</span><span class="title-third">things<span class="orange-dot">.</span></span></h1>
+          <p class="hero-intro reveal">Curious by nature. Builder by habit. I turn ambitious ideas into thoughtful software, AI experiments, and digital experiences.</p>
+          <div class="hero-actions reveal"><a class="button button-primary magnetic" href="#work"><span>Explore my work</span><b>↘</b></a><a class="text-link" href="https://www.linkedin.com/in/rethesh-narayanagiri/" target="_blank" rel="noreferrer">More about me <span>↗</span></a></div>
+          <div class="hero-foot reveal"><span>SCROLL TO EXPLORE</span><span class="scroll-mark"><i></i></span><span>01 — 04</span></div>
+        </div>
+
+        <div class="hero-art" aria-label="An animated 3D abstract orange core surrounded by orbital rings">
+          <div class="art-label art-label-top"><span>FIG. 01</span><span>IDEAS IN ORBIT</span></div>
+          <div class="orbit-stage" id="orbit-stage">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+            <div class="orbit-path path-one"></div><div class="orbit-path path-two"></div>
+            <div class="planet-shadow"></div><div class="planet"><div class="planet-face"></div><div class="planet-highlight"></div><div class="planet-cut"></div><span class="planet-glyph">R<span>.</span></span></div>
+            <div class="satellite satellite-one"><i></i></div><div class="satellite satellite-two"><i></i></div>
+            <div class="orbit-caption"><span class="caption-cross">✳</span><span>BUILD<br />WITH INTENT</span></div>
+          </div>
+          <div class="art-label art-label-bottom"><span>CREATIVITY × ENGINEERING</span><span>2026</span></div>
+          <div class="art-index">R / 001</div>
+        </div>
+        <div class="hero-coordinate">17°23' N<br />78°29' E</div>
+      </section>
+
+      <section class="ticker" aria-label="Areas of interest"><div class="ticker-track"><span>SOFTWARE ENGINEERING</span><b>✳</b><span>ARTIFICIAL INTELLIGENCE</span><b>✳</b><span>CYBERSECURITY</span><b>✳</b><span>PRODUCT BUILDING</span><b>✳</b><span>SOFTWARE ENGINEERING</span><b>✳</b><span>ARTIFICIAL INTELLIGENCE</span><b>✳</b><span>CYBERSECURITY</span><b>✳</b><span>PRODUCT BUILDING</span><b>✳</b></div></section>
+
+      <section class="work section-shell section-pad" id="work">
+        <div class="section-heading reveal"><div><div class="eyebrow"><span class="eyebrow-number">01</span> SELECTED WORK</div><h2>Ideas made<br /><em>tangible.</em></h2></div><p>A few explorations at the intersection of useful software, intelligent systems, and the questions worth asking.</p></div>
+        <div class="project-grid">
+          <article class="project-card project-large tilt-card reveal" aria-label="SatQuery AI project">
+            <div class="project-art satquery-art"><div class="sat-orbit sat-orbit-a"></div><div class="sat-orbit sat-orbit-b"></div><div class="sat-core"><span></span><i></i></div><div class="sat-grid"></div><div class="sat-label">ANALYSIS / 001</div><div class="sat-coordinate">QRY—01<br />ACTIVE</div></div>
+            <div class="project-meta"><div><span class="project-type">AI PRODUCT · IN DEVELOPMENT</span><h3>SatQuery AI</h3><p>AI-powered analysis workflows with generated reports and a considered product interface.</p></div><span class="project-arrow">↗</span></div>
+            <div class="project-tags"><span>AI</span><span>Analysis</span><span>Product design</span></div>
+          </article>
+          <article class="project-card tilt-card reveal" aria-label="Exoplanets using AI project">
+            <div class="project-art exoplanet-art"><div class="starfield"></div><div class="exo-sun"></div><div class="exo-ring"></div><div class="exo-planet"></div><div class="exo-moon"></div><div class="exo-label">DEEP SPACE / EXOPLANET</div></div>
+            <div class="project-meta"><div><span class="project-type">AI · SPACE APPS 2025</span><h3>Exoplanets using AI</h3><p>A solo-built project recognized as Local Winner – Bengaluru at NASA Space Apps Challenge 2025.</p></div><span class="project-arrow">↗</span></div>
+            <div class="project-tags"><span>AI</span><span>Space Apps</span><span>Local Winner</span></div>
+          </article>
+          <article class="project-card tilt-card reveal" aria-label="C2Flow AI project">
+            <div class="project-art flow-art"><div class="flow-node node-a">C₂</div><div class="flow-node node-b">AI</div><div class="flow-node node-c">↗</div><div class="flow-line line-a"></div><div class="flow-line line-b"></div><div class="flow-line line-c"></div><span class="flow-caption">SYSTEM / 002</span><span class="flow-dot"></span></div>
+            <div class="project-meta"><div><span class="project-type">AI PROJECT · EXPLORATION</span><h3>C2Flow AI</h3><p>An AI-related project in active exploration. More details will follow as the product takes shape.</p></div><span class="project-arrow">↗</span></div>
+            <div class="project-tags"><span>AI</span><span>Product exploration</span></div>
+          </article>
+          <div class="project-card studio-card tilt-card reveal">
+            <div class="project-art studio-art"><div class="cave-logo"><div class="cave-mark"><span>&lt;/&gt;</span></div><div class="cave-word">CodeInCave</div></div><div class="studio-slogan">BUILD <i>·</i> SHIP <i>·</i> GROW</div><div class="studio-orb"></div></div>
+            <div class="project-meta"><div><span class="project-type">SOFTWARE STUDIO · FOUNDER</span><h3>CodeInCave</h3><p>An early-stage software venture building websites, applications, and digital solutions.</p></div><span class="project-arrow">✳</span></div>
+            <div class="project-tags"><span>Software</span><span>Entrepreneurship</span><span>Hyderabad</span></div>
+          </div>
+        </div>
+        <div class="work-note reveal"><span class="note-mark">↳</span> Each project is a chance to learn, test an idea, and make something useful.</div>
+      </section>
+
+      <section class="about section-shell section-pad" id="about">
+        <div class="section-heading reveal"><div><div class="eyebrow"><span class="eyebrow-number">02</span> A LITTLE CONTEXT</div><h2>Curiosity is<br />the <em>starting point.</em></h2></div><p>Technology is most exciting when it leaves the screen and makes a real difference for someone.</p></div>
+        <div class="about-layout">
+          <div class="about-copy reveal"><p class="about-lead">I’m Rethesh — a technology-focused builder exploring <span>software engineering</span>, <span>AI/ML</span>, and <span>cybersecurity</span>.</p><p>I like learning by making: turning a question into a prototype, working through the rough edges, and sharing what I discover. My interests stretch from intelligent tools and digital safety to community-led learning and product craft.</p><a class="text-link" href="https://www.linkedin.com/in/rethesh-narayanagiri/" target="_blank" rel="noreferrer">A little more on LinkedIn <span>↗</span></a></div>
+          <div class="focus-panel reveal"><div class="panel-top"><span>WHAT I’M INTO</span><span>01 — 04</span></div><div class="focus-row"><span>01</span><div><b>Software & product</b><small>Build · Test · Refine</small></div><span class="focus-symbol">⌘</span></div><div class="focus-row"><span>02</span><div><b>Artificial intelligence</b><small>Explore · Experiment · Learn</small></div><span class="focus-symbol">✳</span></div><div class="focus-row"><span>03</span><div><b>Cybersecurity</b><small>Understand · Protect · Improve</small></div><span class="focus-symbol">◈</span></div><div class="focus-row"><span>04</span><div><b>Community & ideas</b><small>Share · Connect · Build</small></div><span class="focus-symbol">↗</span></div></div>
+        </div>
+        <div class="principle-strip reveal"><span>MY APPROACH</span><p>Stay curious <b>×</b> Build with intent <b>×</b> Keep learning</p><span class="strip-symbol">✳</span></div>
+      </section>
+
+      <section class="recognition section-shell section-pad" id="recognition">
+        <div class="section-heading reveal"><div><div class="eyebrow"><span class="eyebrow-number">03</span> MILESTONES</div><h2>Small steps.<br /><em>Real momentum.</em></h2></div><p>Moments that made the journey feel a little more real—and gave me another reason to keep building.</p></div>
+        <div class="recognition-list">
+          <article class="recognition-item reveal"><span class="recognition-year">2026</span><div class="recognition-icon">✳</div><div class="recognition-copy"><span>INNOVATION · INDIA</span><h3>Bronze Award</h3><p>INEX India 2026 — India International Innovation & Invention Expo, hosted at Amity University Hyderabad.</p></div><span class="recognition-mark">↗</span></article>
+          <article class="recognition-item reveal"><span class="recognition-year">2025</span><div class="recognition-icon winner-icon">✦</div><div class="recognition-copy"><span>NASA SPACE APPS · BENGALURU</span><h3>Local Winner — Bengaluru</h3><p>NASA International Space Apps Challenge 2025 · “Exoplanets using AI” · Solo participant.</p></div><span class="recognition-mark">↗</span></article>
+        </div>
+        <div class="recognition-foot reveal"><span class="status-dot"></span> Always learning. Always building.</div>
+      </section>
+
+      <section class="contact section-shell" id="contact"><div class="contact-orbit" aria-hidden="true"><i></i><i></i><i></i></div><div class="contact-inner reveal"><div class="eyebrow"><span class="eyebrow-number">04</span> OPEN TO GOOD CONVERSATIONS</div><h2>Have an idea?<br /><em>Let’s make it real.</em></h2><p>Interested in building something useful, learning together, or talking technology? I’d love to hear from you.</p><a class="button button-primary magnetic" href="https://www.linkedin.com/in/rethesh-narayanagiri/" target="_blank" rel="noreferrer"><span>Start a conversation</span><b>↗</b></a></div><div class="contact-coordinate">AVAILABLE FOR<br />COLLABORATION</div></section>
+    </main>
+
+    <footer class="footer section-shell"><a class="wordmark footer-brand" href="#home"><span class="mark">R<span>.</span></span><span class="wordmark-name">RETHESH<br />NARAYANAGIRI</span></a><span class="footer-note">Made with curiosity <b>✳</b> Hyderabad, India</span><div class="footer-links"><a href="https://www.linkedin.com/in/rethesh-narayanagiri/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="#home">BACK TO TOP ↑</a></div><span class="copyright">© 2026</span></footer>
+  </body>
+</html>
